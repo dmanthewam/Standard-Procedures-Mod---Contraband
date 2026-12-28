@@ -10,6 +10,8 @@ Choose one method. If switching from Windows setup, uninstall it first. Open Ste
 
 **VirusTotal scan reports** · [Windows setup — 0/65 detections](https://www.virustotal.com/gui/file/0f1bbb6c082eda1b759242a9e41bce317f3a590c84da8561a702d4ea44788eb2) · [Drag and drop — 0/64 detections](https://www.virustotal.com/gui/file/8bfe410c4b010611a3caf60acea46ab7d74615a07487ff66665a76ed8f557dcd)
 
+**Discord** · [Join the Standard Procedures server](https://discord.gg/xSkqGugYyY) · [Open the Contraband mod post](https://discordapp.com/channels/1358576354735689890/1586938974226751579)
+
 ## Mushrooms · 4 per bag
 
 A clear zip bag is now part of the free 12-item kit. Extra bags cost **5P ($5)** under **B → Equipment** in full-mode games with a buy menu.
