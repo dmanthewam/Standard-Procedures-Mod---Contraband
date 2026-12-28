@@ -1,33 +1,57 @@
-# Contraband 0.10.0 for Standard Procedures
+# Contraband 0.11.0 for Standard Procedures
 
-## [01 — Download Windows installer and uninstaller (.zip)](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/download/v0.10.0/01-Windows-Installer-and-Uninstaller-Contraband-0.10.0.zip)
+## [01 — Download Windows installer and uninstaller (.zip)](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/download/v0.11.0/01-Windows-Installer-and-Uninstaller-Contraband-0.11.0.zip)
 
-Close Standard Procedures and extract the entire ZIP outside the game folder. Keep the files together. Double-click **Install.cmd** to install or update. Close the game and double-click **Uninstall.cmd** to remove this version. The installer is unsigned. Its build script is included.
+Close Standard Procedures and extract the entire ZIP outside the game folder. Keep the files together. Double-click **Install.cmd** to install or update. Close the game and double-click **Uninstall.cmd** to remove this version. The installer is unsigned. Its build script is included. Uninstall keeps **config.ini** so you can reuse your selections. Delete that file after removal to reset them.
 
-## [02 — Download drag-and-drop version (.zip)](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/download/v0.10.0/02-Drag-and-Drop-Contraband-0.10.0.zip)
+## [02 — Download drag-and-drop version (.zip)](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/download/v0.11.0/02-Drag-and-Drop-Contraband-0.11.0.zip)
 
-Choose one method. If switching from Windows setup, uninstall it first. Open Steam → Standard Procedures → Manage → Browse local files. Extract the ZIP and copy **mods** and **override.cfg** beside **Standard_Procedures.exe**. If you already have **override.cfg**, keep it and follow **INSTALL.txt** to merge the autoload entry. Replace all 16 scripts when upgrading manually. See **UNINSTALL.txt** for removal.
+Choose one method. If switching from Windows setup, uninstall it first. Open Steam → Standard Procedures → Manage → Browse local files. Extract the ZIP and copy **mods** and **override.cfg** beside **Standard_Procedures.exe**. If you already have **override.cfg**, keep it and follow **INSTALL.txt** to merge the autoload entry. Replace all 17 scripts and keep your edited **config.ini** when upgrading manually. See **UNINSTALL.txt** for removal.
 
-**VirusTotal scan reports** · [Windows setup — 0/65 detections](https://www.virustotal.com/gui/file/0f1bbb6c082eda1b759242a9e41bce317f3a590c84da8561a702d4ea44788eb2) · [Drag and drop — 0/64 detections](https://www.virustotal.com/gui/file/8bfe410c4b010611a3caf60acea46ab7d74615a07487ff66665a76ed8f557dcd)
+**VirusTotal scan reports** · [Windows setup](https://www.virustotal.com/gui/file/7f354784816d23dd11e1a42b7bb1e3f4b6a7ac7b51a31385804bb6680b07d288) · [Drag and drop](https://www.virustotal.com/gui/file/9f483ad955d63b4b5181c6550a61353d463731c71273d460ee657c230d75aa44)
 
 **Discord** · [Join the Standard Procedures server](https://discord.gg/xSkqGugYyY) · [Open the Contraband mod post](https://discordapp.com/channels/1358576354735689890/1586938974226751579)
 
-## Mushrooms · 4 per bag
+## Choose your own starting kit
 
-A clear zip bag is now part of the free 12-item kit. Extra bags cost **5P ($5)** under **B → Equipment** in full-mode games with a buy menu.
+Both downloads give you the same 13 items by default. Close the game, open **mods/Contraband/config.ini** in Notepad, and change the entries under **[SpawnItems]**. Save and restart. For example, these two lines keep mushrooms in your kit and leave the tab out.
 
-- **Tab** — Double-click **MUSHROOMS** to equip the bag. Leave your other hand free, remove your gas mask, close chat and release Tab.
-- **Left click** — Eat one mushroom with the bag in your **right hand**.
-- **Right click** — Eat one with the bag in your **left hand**.
+```ini
+Mushrooms=Yes
+Acid=No
+```
 
-Your free hand opens the bag and lifts one mushroom to your mouth. Wait for the hand to return before clicking again. The counter goes from **4/4** to **0/4**.
+Set all 13 to **No** for an empty starting kit. Your choices apply to you alone in local and full mode. In full mode, extras still cost **5P ($5)** under **B → Equipment** where a buy menu is available.
 
-Each bite starts with six clear seconds. The scenery then sways and colors shift, reaching full strength at 30 seconds. The effect fades from 45 to 60 seconds. Additional bites build gradually up to a cap. Only you see the effect. Your camera, aim, movement speed and stamina stay unchanged. Stop if the motion makes you uncomfortable.
+## Mushrooms · four per bag
+
+- **Tab** — Double-click **MUSHROOMS**, free your other hand, remove your gas mask, then close chat and release Tab.
+- **Left click** — Eat one from the bag in your **right hand**.
+- **Right click** — Eat one from the bag in your **left hand**.
+
+Wait for your hand to return before clicking again. Each bite lasts **two minutes**, including six clear seconds at the start. It builds to full strength by 0:30 and fades from 1:45 to 2:00. Each bite has its own timer, so the levels overlap and wear off in stages.
+
+1. The room appears to breathe and colors drift.
+2. Textures stream up the walls.
+3. Moving patterns spread over surfaces and trails follow turns.
+4. Blinking eyes appear in the patterns.
+
+## Acid Tab · one use
+
+- **Tab** — Double-click **ACID TAB**. Remove your gas mask, close chat and release Tab. Your other hand can stay occupied.
+- **Left click** — Use the tab in your **right hand**.
+- **Right click** — Use the tab in your **left hand**.
+
+The printed tab lifts to your mouth and leaves an empty sleeve. Rotating mirror patterns, split colors and neon bands build over nine seconds. The effect lasts **two minutes**, including a 15-second fade. Another tab restarts the timer.
+
+Both effects are local and leave aim and movement unchanged. Under **[VisualEffects]**, set **MushroomIntensity** from 0 to 200 (100 by default), **MushroomEyes=No** to hide eyes, or **MotionTrails=No** to disable trails on both trips. Stop if the motion makes you uncomfortable.
 
 ## Multiplayer and controls
 
-For full synchronization, the host must enable **Modded** and everyone must use **0.10.0**. In mixed lobbies that allow client mods, your kit is local. Players running 0.10.0 can see each other’s animations when Steam lobby updates are available.
+In mixed lobbies that allow client mods, your kit stays local. Other 0.11.0 players can see your animations when Steam shares lobby data. For shared items and full sync, the host must enable **Modded** and everyone must run **0.11.0**.
 
-Both ZIPs include **CONTROLS.txt**. [Full controls for all 12 items on Nexus Mods](https://www.nexusmods.com/standardprocedures/mods/147)
+Both ZIPs include **CONTROLS.txt**. [Full controls for all 13 items on Nexus Mods](https://www.nexusmods.com/standardprocedures/mods/147)
 
-[View release files and SHA-256 checksums](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/tag/v0.10.0)
+Tested offline in Standard Procedures 1.0.9 on Windows. All 1,619 automated checks passed, including simulated multiplayer. Live two-PC play remains unverified. The isolated game crashed on exit after leaving a level. This also happened in a previous unmodded test.
+
+[View release files and SHA-256 checksums](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/tag/v0.11.0)
