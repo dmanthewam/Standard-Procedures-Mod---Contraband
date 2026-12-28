@@ -30,6 +30,4 @@ For full synchronization, the host must enable **Modded** and everyone must use 
 
 Both ZIPs include **CONTROLS.txt**. [Full controls for all 12 items on Nexus Mods](https://www.nexusmods.com/standardprocedures/mods/147)
 
-Tested offline on Standard Procedures 1.0.9 for Windows. Two-PC multiplayer remains unverified. An offline test crashed on exit with and without the mod.
-
 [View release files and SHA-256 checksums](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/tag/v0.10.0)
