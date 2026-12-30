@@ -181,14 +181,3 @@ Close the game first.
 **Manual copy** — Back up override.cfg outside the game folder. Delete only the Contraband line under [autoload]. Save the file and move only `mods\Contraband` outside the game. Keep the parent mods folder and any shared configuration. Keep your config.ini if you plan to reinstall.
 
 Start the game to confirm the kit is gone and the other mods still load.
-
-## Troubleshooting
-
-- **Other mods stopped loading** — Compare override.cfg with your backup or each mod’s installation instructions. Restore only missing entries. The Windows launchers keep timestamped backups after the first install and removal snapshots in **Contraband-backups**. Running the MSI directly or uninstalling through Windows Settings skips those backups.
-- **Missing kit** — Check for `mods\Contraband\start.gd` under the game folder. Avoid a second mods folder inside the first. Check your selections in Edit kit and respawn.
-- **Clicking draws a weapon** — Check the game’s inventory slot keybinds for conflicts with the mouse buttons.
-- **An action won’t start** — Release Tab, close chat, check both hands and wait for the last animation to finish. Hover over each item to check remaining portions.
-
-This mod depicts tobacco, alcohol and drug use. Intense motion and color shifts may cause discomfort. Stop if you feel unwell. Loader tests used simulated add-ons. The Vortex file layout was checked against extension 1.0.0. Live Vortex deployment, all ten mods running together and two-PC multiplayer remain unverified. Earlier offline testing found an exit crash both with and without Contraband. Its cause is unknown.
-
-OpenAI Codex generated the code and wrote the mod page text.
