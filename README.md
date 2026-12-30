@@ -3,6 +3,8 @@
 **[01 — Windows installer and uninstaller](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/raw/refs/heads/main/01-Windows-Installer-and-Uninstaller-Contraband-0.12.1.zip)**  
 **[02 — Drag and drop or Vortex](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/raw/refs/heads/main/02-Drag-and-Drop-Contraband-0.12.1.zip)**
 
+**[0.12.1 changelog and 10 optional mods](CHANGELOG.md)** · [Detailed setup guide](COMPATIBILITY.md)
+
 Mushrooms make the room breathe and send textures up walls in four stages. LSD twists the scenery into faster swirls. Both last two minutes and leave your aim steady.
 
 Pick one download. Both include the same 13 items, animations, personal settings and multiplayer support. The Windows installer can merge your existing mod startup file. The manual ZIP also supports Mod Manager Download on [Nexus Mods](https://www.nexusmods.com/standardprocedures/mods/147).
@@ -18,7 +20,11 @@ Release **Tab** and close chat before using an item. Watch the bottom of your sc
 
 ## New in 0.12.1
 
-Contraband works on its own. This update adds discovery through two existing loader formats, prevents duplicate startup, and keeps other weapon listeners and shop entries intact. The Windows launcher backs up your startup file before each change. Rerun Install.cmd to restore Contraband if another install removed its line. The manual and Vortex package contains templates instead of live configuration files.
+- Added Vortex support to the manual ZIP.
+- Added mod.gd and mod.json support. No extra loader required.
+- Prevented duplicate kits when multiple loaders start Contraband.
+- Windows setup backs up override.cfg and keeps your kit settings.
+- Manual updates replace 20 scripts and mod.json. Keep config.ini.
 
 ## Inventory and controls
 
@@ -118,7 +124,16 @@ If the cigarette or joint is in your left hand, use **right click** instead.
 **F while sealed** — Uncap without taking a sip.  
 **F while open** — Pour out one measure without applying the drinking effect.
 
-### 11 • Mushrooms (shrooms)
+### 11 • Cocaine bag
+
+**Tab → Pouch** — Equip the bag. You get four portions. The gun and knife are separate game items, available in Freeplay.  
+**F** — Toggle the bag seal.  
+**Left click / Right click** — Aim at a clear, flat tabletop within reach and use the hand holding the bag. Stow it afterward.  
+**R with a gun equipped** — Aim at the placed rock to break it up.  
+**R with a knife or bayonet equipped** — Aim at the powder to make three rows.  
+**Y** — Remove your gas mask, free one hand and aim at a row. Tap Y once. The rolled $100 bill appears automatically and costs no P.
+
+### 12 • Mushrooms (shrooms)
 
 **Tab → Pouch** — Equip the bag and leave your other hand empty.  
 **Left click / Right click** — Eat one from the right-hand or left-hand bag. Wait for your hand to return. A bag holds four mushrooms.
@@ -130,23 +145,14 @@ Each bite lasts **two minutes**, including a six-second delay. It builds to full
 3. Surfaces curl as the colors shift.
 4. The walls and floor bend in deeper swirls.
 
-### 12 • Acid tab (LSD)
+### 13 • Acid tab (LSD)
 
 **Tab → Pouch** — Equip the single-use sleeve.  
 **Left click / Right click** — Use the tab from the right or left hand.
 
 The scenery twists in faster, opposing swirls as colors shift. The effect builds over nine seconds and fades during the last 15 seconds of its **two minutes**. Another tab restarts the timer. Both trips affect only your view and leave your aim steady.
 
-### 13 • Cocaine bag
-
-**Tab → Pouch** — Equip the bag. You get four portions. The gun and knife are separate game items, available in Freeplay.  
-**F** — Toggle the bag seal.  
-**Left click / Right click** — Aim at a clear, flat tabletop within reach and use the hand holding the bag. Stow it afterward.  
-**R with a gun equipped** — Aim at the placed rock to break it up.  
-**R with a knife or bayonet equipped** — Aim at the powder to make three rows.  
-**Y** — Remove your gas mask, free one hand and aim at a row. Tap Y once. The rolled $100 bill appears automatically and costs no P.
-
-## Existing effects
+## Visual effects and full-mode bonuses
 
 Cocaine adds silver mist at the edges, meth adds cool blue haze at the top and crack adds amber haze in the lower corners. Repeated use during the one-minute effect increases the haze up to 2.5×. The latest item determines the color.
 
