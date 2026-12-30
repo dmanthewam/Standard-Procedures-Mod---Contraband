@@ -1,61 +1,172 @@
-# Contraband 0.11.1 for Standard Procedures
+# Contraband 0.12.0 for Standard Procedures
 
-## [01 — Download Windows installer and uninstaller (.zip)](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/download/v0.11.1/01-Windows-Installer-and-Uninstaller-Contraband-0.11.1.zip)
+**[01 — Windows installer and uninstaller](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/raw/refs/heads/main/01-Windows-Installer-and-Uninstaller-Contraband-0.12.0.zip)**  
+**[02 — Drag-and-drop ZIP](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/raw/refs/heads/main/02-Drag-and-Drop-Contraband-0.12.0.zip)**
 
-Close Standard Procedures and extract the entire ZIP outside the game folder. Keep the files together. Double-click **Install.cmd** to install or update. Close the game and double-click **Uninstall.cmd** to remove this version. The installer is unsigned. Its build script is included. Uninstall keeps **config.ini** so you can reuse your selections. Delete that file after removal to reset them.
+Mushrooms make the room breathe and send textures up walls in four stages. LSD twists the scenery into faster swirls. Both last two minutes and leave your aim steady.
 
-## [02 — Download drag-and-drop version (.zip)](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/download/v0.11.1/02-Drag-and-Drop-Contraband-0.11.1.zip)
+Pick one download. Both include the same 13 items, animations, personal settings and multiplayer support. The Windows installer can merge your existing mod startup file. The manual ZIP is also available on [Nexus Mods](https://www.nexusmods.com/standardprocedures/mods/147).
 
-Choose one method. If switching from Windows setup, uninstall it first. Open Steam → Standard Procedures → Manage → Browse local files. Extract the ZIP and copy **mods** and **override.cfg** beside **Standard_Procedures.exe**. If you already have **override.cfg**, keep it and follow **INSTALL.txt** to merge the autoload entry. Replace all 17 scripts and keep your edited **config.ini** when upgrading manually. See **UNINSTALL.txt** for removal.
+VirusTotal reports for 0.12.0 · [Windows ZIP](https://www.virustotal.com/gui/file/ae760a2aae0fa88c28a9a3e54c0762ab1db9da2a7ea9603782daa1a8369ab55e) · [Manual ZIP](https://www.virustotal.com/gui/file/18b728d4d1df70503c47ec4fcbb279b45b3cf106d067997d9c53fb1a0b994d2a)  
+Discord · [Join the Standard Procedures server](https://discord.gg/xSkqGugYyY) · [Open the Contraband discussion](https://discordapp.com/channels/1358576354735689890/1586938974226751579)
 
-**VirusTotal scan reports** · [Windows setup](https://www.virustotal.com/gui/file/c6709f4c42ca209664dcba3c9aa2e408cd13b9bd47caee47d726cd3db98224fc) · [Drag and drop](https://www.virustotal.com/gui/file/d49e48154b4a98cd00605cd3fe7337d2f7325f5bed8b3ae00a6ad6960bc2a938)
+## Start here
 
-**Discord** · [Join the Standard Procedures server](https://discord.gg/xSkqGugYyY) · [Open the Contraband mod post](https://discordapp.com/channels/1358576354735689890/1586938974226751579)
+Spawn and hold **Tab**. Your weapons and medical supplies appear under **Gear**. Click **Pouch** for Contraband. The number shows how many items are stowed there. Double-click an item to equip it or drag it to an empty hand. Equipped items and quick slots stay visible on both pages. Click **Gear** to switch back.
 
-## What changed in 0.11.1
+Release **Tab** and close chat before using an item. Watch the bottom of your screen for the next action. If the hint says you need a lighter or a free hand, hold **Tab** again to change your setup.
 
-Mushrooms and Acid Tab now move and recolor the scenery itself. Wall textures flow upward, corners bend and the floor rolls in waves. Acid Tab creates faster, stronger swirls. The center of your view stays steady. Both effects last two minutes. You can keep your config.ini. The old MushroomEyes setting is ignored.
+## What changed in 0.12.0
 
-## Choose your own starting kit
+- **Edit your free kit in-game.** Hold **Tab → Edit kit**. Choose the highlighted items you want to keep and click **Save** before releasing Tab. Use **All** or **None** to start over. Your selection arrives on your next spawn and leaves the current kit alone.
+- **Find bandages faster.** Tab opens on Gear. Contraband gets a separate Pouch page. If you select no items and have none with you, the pouch controls stay hidden. Edit kit is still available.
+- **See controls and connection status.** The badge above your inventory shows the current mode. Toggle **Action prompts** in Edit kit and save to turn the on-screen hints on or off.
+- **Vodka has separate drinking and pouring animations.** The bottle follows the hand you equipped it in. The liquid level changes as the bottle tips.
+- **Keep other mods installed.** The manual ZIP separates first-install files from upgrades. The Windows launchers back up your startup file before merging or removing Contraband.
 
-Both downloads give you the same 13 items by default. Close the game, open **mods/Contraband/config.ini** in Notepad, and change the entries under **[SpawnItems]**. Save and restart. For example, these two lines keep mushrooms in your kit and leave the tab out.
+## Install on Windows
+
+Close Standard Procedures. Extract the entire ZIP to a folder outside the game. In Steam, right-click **Standard Procedures → Manage → Browse local files**. Look for `Standard_Procedures.exe`. Back up any personal changes before upgrading.
+
+### Option 1 — Windows installer
+
+Double-click **Install.cmd** in the extracted folder. Keep its MSI and mods folder together. Setup finds your Steam installation, preserves your personal configuration and adds Contraband to the existing startup file. Windows may ask you to confirm because the installer is unsigned. The installer supports upgrades from Windows Installer versions 0.7 through 0.11.1.
+
+### Option 2 — Drag and drop
+
+If switching from Windows setup, remove that copy through **Settings → Apps → Installed apps → Contraband** first.
+
+1. Drag only the extracted **mods** folder beside `Standard_Procedures.exe`. Merge folders and replace the Contraband scripts when updating. Leave **First install only** outside the game.
+2. **If there is no override.cfg**, copy only `First install only\override.cfg` beside the game executable.
+3. **If override.cfg already exists**, keep it. Back it up outside the game. Open the original in Notepad and look under `[autoload]`. If the following entry is missing, add it once before the next section. If the section itself is missing, append both lines below. Save as plain text with the original .cfg extension.
 
 ```ini
-Mushrooms=Yes
-Acid=No
+[autoload]
+Contraband="*res://mods/Contraband/start.gd"
 ```
 
-Set all 13 to **No** for an empty starting kit. Your choices apply to you alone in local and full mode. In full mode, extras still cost **5P ($5)** under **B → Equipment** where a buy menu is available.
+**Check either installation.** Start Offline Freeplay, spawn and hold **Tab**. Look for **Edit kit** at the top and **Pouch** on the left if you have items. Check that your other mods still load. The included CONTROLS.txt is an offline copy of the item guide.
 
-## Mushrooms · four per bag
+## Play solo or with friends
 
-- **Tab** — Double-click **MUSHROOMS**, free your other hand, remove your gas mask, then close chat and release Tab.
-- **Left click** — Eat one from the bag in your **right hand**.
-- **Right click** — Eat one from the bag in your **left hand**.
+**LOCAL KIT** — You can use your personal kit in regular or mixed lobbies that allow client mods, even when the host has no copy. You can see your own props and animations. Other 0.12.0 players can also see held items, animations and tabletop changes when Steam lobby updates are available. Players without Contraband cannot see them. The mod uses Steam lobby member data to share version, action, hand contents and tabletop positions. If updates are unavailable your kit still works locally.
 
-Wait for your hand to return before clicking again. Each bite lasts **two minutes**, including six clear seconds at the start. It builds to full strength by 0:30 and fades from 1:45 to 2:00. Each bite has its own timer, so the levels overlap and wear off in stages.
+Local items weigh nothing and stay with you. Other players cannot use your local supplies or table. Standard game pickups take priority over local props. Buying extras, sharing physical items and receiving stat bonuses require full mode.
 
-1. The room appears to breathe and colors drift.
-2. Textures stream up the walls.
-3. Wall edges curl and colors drift across the room.
-4. The floor and walls bend into deeper, slower swirls.
+**OFFLINE** — Offline Freeplay runs full mode with your own kit. Use Freeplay’s free spawn menu for extras.
 
-## Acid Tab · one use
+**FULL SYNC** — The host checks **Modded** when creating the lobby. Everyone, including the host, needs 0.12.0. Wait for everyone to connect and check the badge before sharing. In modes with a shop, finish kit selection, press **B** and open **Equipment**. Each of the 13 items costs **5P**. Your kit choices only affect what you receive for free.
 
-- **Tab** — Double-click **ACID TAB**. Remove your gas mask, close chat and release Tab. Your other hand can stay occupied.
-- **Left click** — Use the tab in your **right hand**.
-- **Right click** — Use the tab in your **left hand**.
+If the lobby cannot confirm a player’s version, it can switch to Local Kit and clear physical Contraband items. Purchases are not refunded. Free kits return when everyone is compatible again.
 
-The printed tab lifts to your mouth and leaves an empty sleeve. Over nine seconds the scenery twists in opposing directions and its colors shift faster than they do with mushrooms. The effect lasts **two minutes**, including a 15-second fade. Another tab restarts the timer.
+## Default controls
 
-Both effects are local and leave aim and movement unchanged. Under **[VisualEffects]**, set **MushroomIntensity** from 0 to 200 (100 by default) and **MotionTrails=No** to disable trails on both trips. Stop if the motion makes you uncomfortable.
+- **Tab** — Hold to open inventory. Click **Pouch** to find Contraband. Hover over an item for its condition or remaining portions.
+- **Double-click** — Equip or stow an item. Drag to an empty hand for precise placement.
+- **Left click** — Use the item in your **right** hand.
+- **Right click** — Use the item in your **left** hand.
+- **F** — Use the alternate action on the priority item.
+- **R** — Load a matching pair or use an equipped tool at a tabletop target.
+- **Y** — Play the rolled $100 bill animation on the selected row.
+- **Ctrl** — Crouch to bring a tabletop within reach.
+- **Q / E** — Drop or pick up physical items in full mode.
+- **B** — Open the buy menu in supported full-mode games.
 
-## Multiplayer and controls
+## How to use all 13 items
 
-In mixed lobbies that allow client mods, your kit stays local. Other 0.11.1 players can see your animations when Steam shares lobby data. For shared items and full sync, the host must enable **Modded** and everyone must run **0.11.1**.
+Remove your gas mask before smoking, eating or drinking. Let each animation finish before starting the next one. The examples below use the main item in your right hand unless noted.
 
-Both ZIPs include **CONTROLS.txt**. [Full controls for all 13 items on Nexus Mods](https://www.nexusmods.com/standardprocedures/mods/147)
+### 1–3 • Cigarette, joint and lighter
 
-The 0.11.1 shader was tested in Godot 4.8 using a scene captured from Standard Procedures 1.0.9. All 1,619 automated checks passed, including simulated multiplayer. Live two-PC play remains unverified. An earlier isolated game test crashed on exit after leaving a level. This also happened in a previous unmodded test.
+**Tab → Pouch** — Equip the cigarette or joint on the right and the reusable lighter on the left. Release Tab.  
+**Left click** — Light the item. Wait for the flame to go out and both hands to lower. Lighting uses no draws.  
+**Left click again** — Take a draw. The cigarette has eight draws and the joint has six. You can stow the lighter while the tip stays lit.  
+**F** — Put it out. Equip the lighter again to relight it.
 
-[View release files and SHA-256 checksums](https://github.com/dmanthewam/Standard-Procedures-Mod---Contraband/releases/tag/v0.11.1)
+If the cigarette or joint is in your left hand, use **right click** instead.
+
+### 4–9 • Bong, nug, meth pipe, meth, crack pipe and crack
+
+**Tab → Pouch** — Equip one matching pair.
+
+- **Bong** in the right hand and **nug** in the left.
+- **Meth pipe** in the right hand and **meth** in the left.
+- **Crack pipe** in the right hand and **crack** in the left.
+
+**R** — Release Tab and press once to load. Each matching refill has three portions. Wait for the refill to return to the pouch.  
+**Tab → Pouch** — Equip the lighter in your left hand. Keep the loaded device on the right. Release Tab.  
+**Left click** — Start the animation. The bong bubbles, the bowl lifts out and the character clears the chamber and exhales. Each pipe has its own heating animation. Wait for the device to return to your pouch before reloading.
+
+### 10 • Vodka
+
+**Tab → Pouch** — Equip the bottle in either hand. Each bottle contains six measures.  
+**Left click / Right click** — Drink from the right or left hand. The first sip opens a sealed bottle. Wait for it to lower before using it again.  
+**F while sealed** — Uncap without taking a sip.  
+**F while open** — Pour out one measure without applying the drinking effect.
+
+### 11 • Mushrooms (shrooms)
+
+**Tab → Pouch** — Equip the bag and leave your other hand empty.  
+**Left click / Right click** — Eat one from the right-hand or left-hand bag. Wait for your hand to return. A bag holds four mushrooms.
+
+Each bite lasts **two minutes**, including a six-second delay. It builds to full strength by 30 seconds and fades during the final 15 seconds. Overlapping bites build through four visual levels.
+
+1. The room breathes and colors drift.
+2. Wall textures flow upward.
+3. Surfaces curl as the colors shift.
+4. The walls and floor bend in deeper swirls.
+
+### 12 • Acid tab (LSD)
+
+**Tab → Pouch** — Equip the single-use sleeve.  
+**Left click / Right click** — Use the tab from the right or left hand.
+
+The scenery twists in faster, opposing swirls as colors shift. The effect builds over nine seconds and fades during the last 15 seconds of its **two minutes**. Another tab restarts the timer. Both trips affect only your view and leave your aim steady.
+
+### 13 • Cocaine bag
+
+**Tab → Pouch** — Equip the bag. You get four portions. The gun and knife are separate game items, available in Freeplay.  
+**F** — Toggle the bag seal.  
+**Left click / Right click** — Aim at a clear, flat tabletop within reach and use the hand holding the bag. Stow it afterward.  
+**R with a gun equipped** — Aim at the placed rock to break it up.  
+**R with a knife or bayonet equipped** — Aim at the powder to make three rows.  
+**Y** — Remove your gas mask, free one hand and aim at a row. Tap Y once. The rolled $100 bill appears automatically and costs no P.
+
+## Existing effects
+
+Cocaine adds silver mist at the edges, meth adds cool blue haze at the top and crack adds amber haze in the lower corners. Repeated use during the one-minute effect increases the haze up to 2.5×. The latest item determines the color.
+
+In full mode the 60-second boost speeds recovery from kicks and flinching, reduces injury slowdown and increases normal ground running speed by up to 7% unless you are the VIP or carrying too much. Reuse refreshes the timer. The movement bonuses do not stack. Injuries and blood loss still need treatment.
+
+The joint and bong have a milder haze. Reusing them refreshes the effect without increasing it. The game’s beer keeps its wobble and dizziness with up to 70% less blur. Beer is separate from the kit.
+
+## Optional file settings
+
+Close the game and open `mods\Contraband\config.ini` in Notepad. The mod creates this file on first run if the folder is writable. The manual ZIP includes a spare template under **First install only**. Keep an existing personal copy.
+
+- **[SpawnItems]** — Set each item to Yes or No. For example, `Mushrooms=Yes` and `Acid=No` keep the bag and leave out the tab.
+- **[Interface]** — Set `Prompts=No` to hide action hints.
+- **[VisualEffects]** — Use `MushroomIntensity=100` for normal strength or a whole number from 0 to 200. Zero disables mushroom visuals. Set `MotionTrails=No` to disable trails for both trips.
+
+Save as config.ini and restart. If saving in-game fails, check write access to that file.
+
+## Uninstall
+
+Close the game first.
+
+**Windows setup** — Double-click **Uninstall.cmd** from the 0.12.0 package, or use **Settings → Apps → Installed apps → Contraband → Uninstall**. Your config.ini and backups remain. Remove just that configuration file after uninstalling if you want to reset preferences.
+
+**Manual copy** — Back up override.cfg outside the game folder. Delete only the Contraband line under [autoload]. Save the file and move only `mods\Contraband` outside the game. Keep the parent mods folder and any shared configuration. Keep your config.ini if you plan to reinstall.
+
+Start the game to confirm the kit is gone and the other mods still load.
+
+## Troubleshooting
+
+- **Other mods stopped loading** — Compare override.cfg with your backup or each mod’s installation instructions. Restore only missing entries. The Windows launchers keep the first available pre-install and pre-removal copies in **Contraband-backups**. Running the MSI directly or uninstalling through Windows Settings skips those backups.
+- **Missing kit** — Check for `mods\Contraband\start.gd` under the game folder. Avoid a second mods folder inside the first. Check your selections in Edit kit and respawn.
+- **Clicking draws a weapon** — Check the game’s inventory slot keybinds for conflicts with the mouse buttons.
+- **An action won’t start** — Release Tab, close chat, check both hands and wait for the last animation to finish. Hover over each item to check remaining portions.
+
+This mod depicts tobacco, alcohol and drug use. Intense motion and color shifts may cause discomfort. Stop if you feel unwell. Live Steam multiplayer across two PCs remains unverified. Earlier offline testing found an exit crash both with and without Contraband. Its cause is unknown.
+
+OpenAI Codex generated the code and wrote the mod page text.
